@@ -19,7 +19,7 @@
 
 | Вариант    | ФИО | Вид исключения | Тест | Reset Vector | Trap vector | Обработчик
 | -------- | ------- | ----- | ----- | ----- | ----- | -----|
-| 5 | Маркевич Павел Андреевич | Illegal instruction | isa rv32mi illegal.S | 0x2000 | 0x1880 | Вывод строки "illexc" |
+| 5 | Маркевич Павел Андреевич | Illegal instruction | isa/rv32mi/illegal.S | 0x2000 | 0x1880 | Вывод строки "illexc" |
 
 ## Ход работы
 
